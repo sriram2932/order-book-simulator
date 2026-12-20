@@ -1,0 +1,7 @@
+trade_id,price,quantity,notional,aggressor_side,buy_order_id,sell_order_id
+1,10.01,600,6006.00,buy,B4,A3
+2,10.02,100,1002.00,buy,B4,A1
+3,9.99,500,4995.00,sell,B2,A4
+4,9.99,100,999.00,sell,B3,A4
+5,10.02,700,7014.00,buy,B6,A1
+6,10.00,300,3000.00,sell,B3,A5
